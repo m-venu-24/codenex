@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
 import {
     BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer
 } from 'recharts';
@@ -8,16 +7,6 @@ import {
     TrendingUp, TrendingDown, Zap
 } from 'lucide-react';
 import InteractiveMap from '../components/InteractiveMap';
-
-const districtData = [
-    { name: 'Dhemaji', cases: 45, risk: 74, color: '#e63946' },
-    { name: 'Lakhimpur', cases: 32, risk: 58, color: '#f5a623' },
-    { name: 'Majuli', cases: 12, risk: 30, color: '#0a7e6e' },
-    { name: 'Jorhat', cases: 28, risk: 45, color: '#f5a623' },
-    { name: 'Golaghat', cases: 8, risk: 15, color: '#0a7e6e' },
-    { name: 'Sivasagar', cases: 15, risk: 25, color: '#0a7e6e' },
-    { name: 'Chirang', cases: 54, risk: 82, color: '#e63946' },
-];
 
 const weeklyTrend = [
     { day: 'Mon', cases: 40 },

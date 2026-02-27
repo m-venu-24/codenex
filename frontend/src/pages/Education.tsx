@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Play, CheckCircle, Info, ChevronRight, Languages, Heart, Shield } from 'lucide-react';
+import { Info, ChevronRight, Languages, Heart, Shield } from 'lucide-react';
 
 const HealthInfo: React.FC = () => {
     return (

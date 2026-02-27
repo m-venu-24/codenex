@@ -1,5 +1,5 @@
 import React from 'react';
-import { Search, Filter, Calendar, Award, Clock, MapPin, ChevronRight, MessageCircle } from 'lucide-react';
+import { Search, Filter, Calendar, Award, Clock, ChevronRight, MessageCircle } from 'lucide-react';
 
 const doctors = [
     { name: "Dr. Arjun Hazarika", spec: "Epidemiologist", qual: "MD, Ph.D", exp: "15 Years", availability: "Available", color: "bg-teal-500", emoji: "👨‍⚕️" },

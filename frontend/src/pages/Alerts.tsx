@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { AlertTriangle, MapPin, Clock, CheckCircle, Search, Filter, Upload, Navigation } from 'lucide-react';
+import { AlertTriangle, MapPin, Clock, CheckCircle, Upload, Navigation } from 'lucide-react';
 
 const mockAlerts = [
     { id: 1, severity: 'HIGH', title: 'Turbidity Spike', location: 'Dhemaji', desc: 'IoT Sensor HP-042 shows 18.4 NTU. Suspected water contamination.', time: '10 mins ago' },
