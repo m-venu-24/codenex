@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+joblib
+prophet
+tensorflow
+keras
+arima
